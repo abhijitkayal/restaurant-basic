@@ -6,6 +6,7 @@ import {
 import { connectDB } from "@/lib/mongodb";
 
 import User from "@/lib/models/User";
+import bcrypt from "bcryptjs";
 
 // GET USERS
 export async function GET(req: NextRequest) {
@@ -117,19 +118,19 @@ export async function POST(
       );
     }
 
-    const user =
-      await User.create({
-        name,
+   const hashedPassword = await bcrypt.hash(
+  password,
+  12
+);
 
-        email,
-
-        password,
-
-        role,
-        branch: body.branch || "",
-
-        avatar,
-      });
+const user = await User.create({
+  name,
+  email,
+  password: hashedPassword,
+  role,
+  branch: body.branch || "",
+  avatar,
+});
 
     return NextResponse.json({
       success: true,
