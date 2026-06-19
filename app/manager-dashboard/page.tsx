@@ -591,7 +591,7 @@ useEffect(() => {
       : 1,
   }}
 >
-  <input
+  {/* <input
     type="file"
     accept="image/*"
     hidden
@@ -610,7 +610,7 @@ useEffect(() => {
 
       e.currentTarget.value = "";
     }}
-  />
+  /> */}
 
   <img
     src={logo}
@@ -979,7 +979,7 @@ useEffect(() => {
             <User size={18} />
             Employee
           </button>
-          <button
+          {/* <button
             onClick={() => handleTabClick("settings")}
             style={{
               display: "flex",
@@ -1003,7 +1003,7 @@ useEffect(() => {
           >
             <Settings2 size={18} />
             Settings
-          </button>
+          </button> */}
         </div>
 
         {/* Logout */}
@@ -1285,7 +1285,7 @@ useEffect(() => {
             
           <EmployeePage />
         )}
-        {activeTab === "settings" && (
+        {/* {activeTab === "settings" && (
           <div style={{ width: "100%", minHeight: "100%" }}>
             <h1 style={{ fontSize: "32px", marginBottom: "8px" }}>Settings</h1>
             <p style={{ color: "#9ca3af", marginBottom: "20px" }}>
@@ -1367,7 +1367,7 @@ useEffect(() => {
               </div>
             </div>
           </div>
-        )}
+        )} */}
           </>
         )}
       </div>

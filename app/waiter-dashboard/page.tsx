@@ -26,9 +26,9 @@ export default function WaiterDashboard() {
   const [activeTab, setActiveTab] =
     useState("dashboard");
   const [
-  notifications,
-  setNotifications,
-] = useState([]);
+    notifications,
+    setNotifications,
+  ] = useState<any[]>([]);
 const previousCount =
   useRef(0);
 const [
@@ -68,14 +68,14 @@ async function loadDashboard() {
 
         pendingOrders:
           orders.filter(
-            (o) =>
+            (o: any) =>
               o.status ===
               "Pending"
           ).length,
 
         servedOrders:
           orders.filter(
-            (o) =>
+            (o: any) =>
               o.status ===
               "Served"
           ).length,

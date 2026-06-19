@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-const MONGO_URI = "mongodb+srv://HACK:giDCgxy2d3HiO7IE@hackethic.ozjloba.mongodb.net/resturant_management?retryWrites=true&w=majority&appName=HACKETHIC";
+const MONGO_URI = "mongodb+srv://HACK:giDCgxy2d3HiO7IE@hackethic.ozjloba.mongodb.net/restaurant_management-basic?retryWrites=true&w=majority&appName=HACKETHIC";
 
 if (!MONGO_URI) {
   throw new Error("Please add MONGO_URI in .env.local");
